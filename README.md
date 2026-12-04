@@ -50,7 +50,7 @@ jupyter notebook CGC-Compressor-Analysis.ipynb
 8. **Lifetime distribution**: inverse Gaussian vs Weibull, checked with a parametric-bootstrap
    Kolmogorov–Smirnov test (α = 0.05).
 9. **Maintenance trigger**: rolling-origin refit every month; maintenance is due when the 10th percentile
-   of the RUL falls within the planning horizon H (1 month; 6 months as sensitivity).
+   of the RUL falls within the planning horizon H = 1 month.
 
 ## Main results
 
